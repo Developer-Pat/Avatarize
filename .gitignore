@@ -1,0 +1,66 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Input images for avatar processing
+input_images/
+
+# Database files
+avatars.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Test output directories
+test_output/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+dmypy.json
+
+# Sphinx generated documentation
+_build/
+docs/_build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Planning and analysis documents (may contain local paths)
+_no_commit/
